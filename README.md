@@ -1,59 +1,55 @@
-
 # Hi, I'm Taisia 👋
 
 **AI Engineering student at ITMO University**
 
-Interested in machine learning, data science, mathematical modeling, and software engineering.
+Focused on developing my skills in Computer Vision and Deep Learning, with a strong interest in mathematical methods, machine learning, and scientific computing.
 
-## Areas of Interest
+## Research & Technical Interests
 
-- Machine Learning and Deep Learning
-- Data Science and Statistical Analysis
-- Mathematical Modeling and Optimization
-- Computer Vision
-- Scientific Computing
-- Algorithms and Data Structures
+- Computer Vision and Image Analysis
+- Deep Learning and Neural Networks
+- Medical Image Analysis
+- Machine Learning
+- Mathematical Modeling and Numerical Optimization
+- Statistical Data Analysis
 
-## Selected Academic Projects
+## Selected Projects
 
-A selection of practical projects developed during my AI Engineering studies.
+### Machine Learning & Software Engineering
 
-| Project | Topics |
-| --- | --- |
-| [Optimization Methods](https://github.com/TaisaKuz/metoptlab1) | Numerical optimization, implementation of optimization algorithms, experimental analysis |
-| [Stochastic Optimization](https://github.com/TaisaKuz/Metoplab2) | Stochastic optimization methods and experimental evaluation |
-| [Time-Series Filtering](https://github.com/TaisaKuz/lab3) | Signal processing, smoothing methods, Kalman filtering |
-| [Neural Network from Scratch](https://github.com/TaisaKuz/lab4-) | Binary classification, neural network implementation, gradient-based optimization |
-| [Statistics and Data Analysis](https://github.com/TaisaKuz/Statistics-and-Data-Analysis) | Statistical analysis and data processing |
+- [Fraud Detection System](https://github.com/seichikk/fraud-detector) — Collaborative project. Designed and implemented the end-to-end data flow for transaction processing, including data ingestion, asynchronous processing, ML inference, and result persistence.
+- [Neural Network from Scratch](https://github.com/TaisaKuz/lab4-) — Binary classification and neural network implementation.
+- [Statistics and Data Analysis](https://github.com/TaisaKuz/Statistics-and-Data-Analysis) — Statistical analysis, probability, and data processing.
+
+### Mathematical Methods & Scientific Computing
+
+- [Optimization Methods](https://github.com/TaisaKuz/metoptlab1) — Numerical optimization algorithms and experimental analysis.
+- [Stochastic Optimization](https://github.com/TaisaKuz/Metoplab2) — Stochastic optimization methods and computational experiments.
+- [Time-Series Filtering](https://github.com/TaisaKuz/lab3) — Signal processing, smoothing methods, and Kalman filtering.
+
+## Algorithms & Data Structures
+
+Selected coursework contributions:
+
+- [Lab 1 — Pull Request](https://github.com/aiAlgo25/lab1/pull/165)
+- [Lab 2 — Pull Request](https://github.com/aiAlgo25/lab2/pull/186)
+- [Lab 4 — Pull Request](https://github.com/aiAlgo25/lab4/pull/134)
+- [Lab 5 — Pull Request](https://github.com/aiAlgo25/lab5/pull/126)
+- [Lab 7 — Pull Request](https://github.com/aiAlgo25/lab7/pull/108)
+- [Lab 8 — Pull Request](https://github.com/aiAlgo25/lab8/pull/116)
 
 ## Technical Skills
 
 **Programming:** Python, C#, Go
 
-**ML & Data:** PyTorch, NumPy, pandas, scikit-learn
+**ML & Data Science:** PyTorch, NumPy, pandas, scikit-learn
 
-**Tools:** Git, Jupyter Notebook, Docker
+**Tools & Infrastructure:** Git, Jupyter Notebook, Docker, PostgreSQL, MLflow
 
-## Currently
+## Current Focus
 
-Continuously developing my skills in machine learning, mathematical methods, data analysis, and software development.
+Deepening my knowledge of Computer Vision and Deep Learning, working with image data, and strengthening the mathematical foundations required for developing machine learning models.
 
 ---
 
-*This profile showcases selected academic coursework and practical projects.*
-
-
-<!--
-**TaisaKuz/TaisaKuz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*This profile showcases selected academic coursework, collaborative development, and practical projects.*
