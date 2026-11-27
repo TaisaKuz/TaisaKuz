@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ITMO_University-AI_Engineering-6366F1?style=for-the-badge" alt="ITMO University — AI Engineering" />
-  <img src="https://img.shields.io/badge/Focus-Computer_Vision-0891B2?style=for-the-badge" alt="Computer Vision" />
-  <img src="https://img.shields.io/badge/Interests-Scientific_ML-8B5CF6?style=for-the-badge" alt="Scientific Machine Learning" />
+  🎓 <b>ITMO University</b> ·
+  🧠 <b>AI Engineering</b> ·
+  👁️ <b>Computer Vision</b>
 </p>
 
 <h2 align="center">Hi, I'm Taisia 👋</h2>
